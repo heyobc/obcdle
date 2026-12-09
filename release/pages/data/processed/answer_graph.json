@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "trusted": {
+    "acı": [
+      "tatlı"
+    ],
+    "aile": [
+      "bütçesi"
+    ],
+    "akıllı": [
+      "saat"
+    ],
+    "alan": [
+      "savunması",
+      "taraması"
+    ],
+    "alarm": [
+      "saati"
+    ],
+    "altın": [
+      "madalya"
+    ],
+    "anlatım": [
+      "biçimi"
+    ],
+    "anten": [
+      "direği",
+      "kablosu"
+    ],
+    "ara": [
+      "sıcak"
+    ],
+    "arka": [
+      "bahçe",
+      "plan",
+      "sokak"
+    ],
+    "arkası": [
+      "yarın"
+    ],
+    "ayak": [
+      "izi"
+    ],
+    "açık": [
+      "alan",
+      "ara",
+      "büfe",
+      "deniz",
+      "gri",
+      "hava",
+      "kapı",
+      "mavi",
+      "mutfak",
+      "oturum",
+      "pembe",
+      "ton",
+      "çek"
+    ],
+    "ağır": [
+      "iş",
+      "söz",
+      "sıklet",
+      "çekim"
+    ],
+    "bahçe": [
+      "arabası",
+      "duvarı",
+      "hortumu",
+      "serası",
+      "sulamak",
+      "taşı"
+    ],
+    "bal": [
+      "kaşığı"
+    ],
+    "başlı": [
+      "başına"
+    ],
+    "başı": [
+      "dönmek",
+      "çekmek"
+    ],
+    "başına": [
+      "buyruk"
+    ],
+    "belli": [
+      "başlı"
+    ],
+    "betimleme": [
+      "tekniği"
+    ],
+    "beyaz": [
+      "perde",
+      "sirke",
+      "taş"
+    ],
+    "bez": [
+      "torba"
+    ],
+    "blok": [
+      "flüt"
+    ],
+    "boncuk": [
+      "dağıtmak",
+      "işi"
+    ],
+    "buzlu": [
+      "cam"
+    ],
+    "cam": [
+      "boncuk",
+      "küre",
+      "üfleme",
+      "şişe"
+    ],
+    "camı": [
+      "silmek"
+    ],
+    "deniz": [
+      "balıkçılığı",
+      "feneri",
+      "haritası",
+      "köpüğü",
+      "topu",
+      "tuzu",
+      "ulaşımı"
+    ],
+    "dersi": [
+      "anlatmak",
+      "dinlemek"
+    ],
+    "dil": [
+      "balığı",
+      "bilgisi",
+      "dökmek",
+      "sürçmesi",
+      "sınavı",
+      "öğrenmek"
+    ],
+    "dilek": [
+      "kipi"
+    ],
+    "doğal": [
+      "dil",
+      "taş"
+    ],
+    "duvar": [
+      "aynası",
+      "lambası",
+      "prizi",
+      "resmi",
+      "saati"
+    ],
+    "duş": [
+      "başlığı"
+    ],
+    "düz": [
+      "tahta",
+      "çizgi"
+    ],
+    "ekmek": [
+      "hamuru"
+    ],
+    "ekran": [
+      "kartı"
+    ],
+    "el": [
+      "ele",
+      "emeği"
+    ],
+    "elbise": [
+      "giymek"
+    ],
+    "eli": [
+      "açık",
+      "ağır",
+      "hafif"
+    ],
+    "eski": [
+      "toprak"
+    ],
+    "film": [
+      "afişi",
+      "müziği",
+      "yapımcısı",
+      "şeridi"
+    ],
+    "fincan": [
+      "tabağı"
+    ],
+    "flüt": [
+      "kılıfı",
+      "çalmak"
+    ],
+    "fotoğraf": [
+      "baskısı"
+    ],
+    "fırın": [
+      "ekmeği",
+      "yakmak",
+      "ızgarası"
+    ],
+    "garaj": [
+      "kapısı"
+    ],
+    "gece": [
+      "nöbeti"
+    ],
+    "gişe": [
+      "rekoru"
+    ],
+    "gri": [
+      "pasaport",
+      "su"
+    ],
+    "gönül": [
+      "gözü"
+    ],
+    "göz": [
+      "göze"
+    ],
+    "gözü": [
+      "açık",
+      "kapalı"
+    ],
+    "gücü": [
+      "yetmek"
+    ],
+    "hafif": [
+      "yemek"
+    ],
+    "hava": [
+      "filtresi",
+      "olayları",
+      "sahası"
+    ],
+    "havuz": [
+      "suyu"
+    ],
+    "ince": [
+      "belli",
+      "porselen",
+      "ses",
+      "çizgi"
+    ],
+    "iş": [
+      "aramak",
+      "bitirmek",
+      "deneyimi",
+      "takibi",
+      "takvimi",
+      "yükü"
+    ],
+    "kadife": [
+      "perde",
+      "ses"
+    ],
+    "kapak": [
+      "resmi"
+    ],
+    "kapalı": [
+      "alan",
+      "garaj",
+      "gişe",
+      "hava",
+      "havuz",
+      "kapı"
+    ],
+    "kapı": [
+      "kolu",
+      "zinciri"
+    ],
+    "karanlık": [
+      "gece"
+    ],
+    "kaya": [
+      "tuzu"
+    ],
+    "kirli": [
+      "beyaz",
+      "sarı"
+    ],
+    "koyu": [
+      "kırmızı",
+      "yeşil"
+    ],
+    "kuru": [
+      "soğuk"
+    ],
+    "kırmızı": [
+      "kadife",
+      "mercimek",
+      "çizgi"
+    ],
+    "kırık": [
+      "beyaz",
+      "tabak"
+    ],
+    "mat": [
+      "siyah"
+    ],
+    "mavi": [
+      "boncuk",
+      "ekran"
+    ],
+    "mutfak": [
+      "bıçağı",
+      "makası",
+      "tartısı",
+      "önlüğü"
+    ],
+    "mutlu": [
+      "son"
+    ],
+    "nöbeti": [
+      "devralmak"
+    ],
+    "oturum": [
+      "başkanı"
+    ],
+    "oyuncak": [
+      "tren"
+    ],
+    "pasaport": [
+      "kontrolü"
+    ],
+    "pembe": [
+      "dizi"
+    ],
+    "perde": [
+      "arkası",
+      "çekmek"
+    ],
+    "porselen": [
+      "fincan",
+      "tabak"
+    ],
+    "rekoru": [
+      "kırmak"
+    ],
+    "renk": [
+      "paleti",
+      "tonu"
+    ],
+    "roman": [
+      "kahramanı",
+      "okumak",
+      "uyarlaması"
+    ],
+    "sabah": [
+      "ezanı",
+      "kahvaltısı",
+      "serinliği",
+      "sisi",
+      "treni",
+      "vapuru"
+    ],
+    "sarı": [
+      "kart"
+    ],
+    "satır": [
+      "başı"
+    ],
+    "seramik": [
+      "tabak"
+    ],
+    "sert": [
+      "kapak",
+      "kaya",
+      "tahta"
+    ],
+    "ses": [
+      "dalgası",
+      "duvarı",
+      "seviyesi",
+      "tonu",
+      "yalıtımı"
+    ],
+    "sesli": [
+      "kitap"
+    ],
+    "sirke": [
+      "ruhu"
+    ],
+    "siyah": [
+      "beyaz",
+      "mürekkep"
+    ],
+    "sol": [
+      "açık",
+      "el"
+    ],
+    "son": [
+      "söz"
+    ],
+    "su": [
+      "birikintisi",
+      "deposu",
+      "kabı",
+      "kuyusu",
+      "kuşu",
+      "sürahisi"
+    ],
+    "söz": [
+      "dinlemek",
+      "düellosu",
+      "hakkı",
+      "kesmek",
+      "sanatı"
+    ],
+    "sözlü": [
+      "tarih"
+    ],
+    "sıcak": [
+      "renk",
+      "su",
+      "yemek",
+      "çorba"
+    ],
+    "sınavı": [
+      "geçmek"
+    ],
+    "tabak": [
+      "yıkamak",
+      "çanak"
+    ],
+    "tahta": [
+      "blok",
+      "kepçe",
+      "oyuncak",
+      "tabla"
+    ],
+    "tarih": [
+      "dersi"
+    ],
+    "tatlı": [
+      "dil",
+      "sert",
+      "söz"
+    ],
+    "taş": [
+      "duvar",
+      "fırın"
+    ],
+    "tek": [
+      "sesli"
+    ],
+    "ton": [
+      "balığı"
+    ],
+    "toprak": [
+      "saha"
+    ],
+    "tren": [
+      "maketi",
+      "seferi",
+      "vagonu",
+      "yolu"
+    ],
+    "usta": [
+      "eli"
+    ],
+    "uzun": [
+      "ince"
+    ],
+    "yakın": [
+      "tarih"
+    ],
+    "yarı": [
+      "açık"
+    ],
+    "yarın": [
+      "sabah"
+    ],
+    "yemek": [
+      "borusu",
+      "masası"
+    ],
+    "yeni": [
+      "satır"
+    ],
+    "yeşil": [
+      "alan",
+      "çay"
+    ],
+    "yolu": [
+      "şaşırmak"
+    ],
+    "zifiri": [
+      "karanlık"
+    ],
+    "çanak": [
+      "anten",
+      "çömlek"
+    ],
+    "çay": [
+      "bahçesi",
+      "bardağı",
+      "fincanı"
+    ],
+    "çek": [
+      "defteri"
+    ],
+    "çekik": [
+      "göz"
+    ],
+    "çekim": [
+      "gücü"
+    ],
+    "çizgi": [
+      "film",
+      "hakemi",
+      "roman"
+    ],
+    "çorba": [
+      "kepçesi"
+    ],
+    "çömlek": [
+      "fırını",
+      "tornası",
+      "yapmak"
+    ],
+    "ön": [
+      "cam"
+    ],
+    "şişe": [
+      "kapağı"
+    ]
+  },
+  "candidates": {}
+}

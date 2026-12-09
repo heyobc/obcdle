@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "original-editorial",
+      "name": "original-editorial",
+      "url": null,
+      "version": "original-2026-12-09-rc3",
+      "downloaded_at": null,
+      "license": "OBCDLE proje sahibinin sınırlı yayın ve dağıtım izni",
+      "license_evidence": "release/pages/README.md#original-rc3-yayın-izni",
+      "path": null,
+      "sha256": null,
+      "kind": "editorial",
+      "depends_on": [],
+      "usage": "approved",
+      "distribution": "approved",
+      "notes": "Original RC snapshot SHA-256: 1fab33c6dd97d77789dd6196431063d3a4559c6e731cc58c03f22b30c630b830"
+    },
+    {
+      "id": "original-provenance",
+      "name": "original-provenance",
+      "url": null,
+      "version": "original-2026-12-09-rc3",
+      "downloaded_at": null,
+      "license": "OBCDLE proje sahibinin sınırlı yayın ve dağıtım izni",
+      "license_evidence": "release/pages/README.md#original-rc3-yayın-izni",
+      "path": "data/processed/original_beta_provenance.csv",
+      "sha256": "c668f2c9eb1132dcedce2c0b6c8fabc0a9eb5904972241a75cce1f150fe2537a",
+      "kind": "derived",
+      "depends_on": [
+        "original-editorial"
+      ],
+      "usage": "approved",
+      "distribution": "approved",
+      "notes": "Original RC snapshot SHA-256: 1fab33c6dd97d77789dd6196431063d3a4559c6e731cc58c03f22b30c630b830"
+    },
+    {
+      "id": "original-graph",
+      "name": "original-graph",
+      "url": null,
+      "version": "original-2026-12-09-rc3",
+      "downloaded_at": null,
+      "license": "OBCDLE proje sahibinin sınırlı yayın ve dağıtım izni",
+      "license_evidence": "release/pages/README.md#original-rc3-yayın-izni",
+      "path": "data/processed/answer_graph.json",
+      "sha256": "182a8eb00204a7c7a813ed9a43407320bdebed60d6e2f7e684e59a1d85cb9a64",
+      "kind": "derived",
+      "depends_on": [
+        "original-provenance"
+      ],
+      "usage": "approved",
+      "distribution": "approved",
+      "notes": "Original RC snapshot SHA-256: 1fab33c6dd97d77789dd6196431063d3a4559c6e731cc58c03f22b30c630b830"
+    },
+    {
+      "id": "original-puzzles",
+      "name": "original-puzzles",
+      "url": null,
+      "version": "original-2026-12-09-rc3",
+      "downloaded_at": null,
+      "license": "OBCDLE proje sahibinin sınırlı yayın ve dağıtım izni",
+      "license_evidence": "release/pages/README.md#original-rc3-yayın-izni",
+      "path": "data/processed/puzzles_playable.json",
+      "sha256": "1eebde686236f3f0bd624c9689bbb06fe977f8c8d050b0964616507c60516eb7",
+      "kind": "derived",
+      "depends_on": [
+        "original-graph"
+      ],
+      "usage": "approved",
+      "distribution": "approved",
+      "notes": "Original RC snapshot SHA-256: 1fab33c6dd97d77789dd6196431063d3a4559c6e731cc58c03f22b30c630b830"
+    }
+  ]
+}
