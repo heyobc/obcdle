@@ -9,7 +9,7 @@ type Turnstile = {
     'refresh-expired': 'never'
     'refresh-timeout': 'never'
     retry: 'never'
-    size: 'flexible'
+    size: 'flexible' | 'compact'
     language: 'tr'
     theme: 'light' | 'dark'
   }) => string
@@ -18,7 +18,10 @@ type Turnstile = {
 
 type Browser = Window & { turnstile?: Turnstile }
 
-const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY?.trim()
+declare const __OBCDLE_PAGES_TURNSTILE_SITE_KEY__: string | null | undefined
+const siteKey = typeof __OBCDLE_PAGES_TURNSTILE_SITE_KEY__ === 'undefined'
+  ? import.meta.env.VITE_TURNSTILE_SITE_KEY?.trim()
+  : __OBCDLE_PAGES_TURNSTILE_SITE_KEY__
 export const hasTurnstileKey = /^[A-Za-z0-9_-]{16,64}$/.test(siteKey ?? '')
 let loading: Promise<Turnstile> | undefined
 
@@ -89,7 +92,7 @@ export async function requestTurnstileToken(): Promise<string> {
       dialog.showModal()
       widget = api.render(container, {
         sitekey: siteKey,
-        size: 'flexible',
+        size: container.clientWidth < 300 ? 'compact' : 'flexible',
         language: 'tr',
         theme: document.documentElement.dataset.theme === 'light' ? 'light' : 'dark',
         callback: finish,

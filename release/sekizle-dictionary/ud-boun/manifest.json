@@ -1,0 +1,54 @@
+{
+  "version": "2026-12-11-rc4",
+  "license": "CC-BY-SA-4.0",
+  "status": "candidate_not_approved",
+  "source": {
+    "id": "ud-boun",
+    "url": "https://github.com/UniversalDependencies/UD_Turkish-BOUN",
+    "version": "09521f40c90904df85524b8e0b43afba6e4c7823",
+    "policy": "conditional-cc-by-sa",
+    "files": [
+      {
+        "name": "boun-train.conllu",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Turkish-BOUN/09521f40c90904df85524b8e0b43afba6e4c7823/tr_boun-ud-train.conllu",
+        "sha256": "ae54aef82e69cb7ccc54703a07e2ebcde66c2e4453a5debfac1eb78dfed60e9f",
+        "bytes": 7975961
+      },
+      {
+        "name": "boun-dev.conllu",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Turkish-BOUN/09521f40c90904df85524b8e0b43afba6e4c7823/tr_boun-ud-dev.conllu",
+        "sha256": "b3531bb26337b3ef258796e6948d2c3469e71704613b9373cd87f341409e2d8d",
+        "bytes": 977609
+      },
+      {
+        "name": "boun-test.conllu",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Turkish-BOUN/09521f40c90904df85524b8e0b43afba6e4c7823/tr_boun-ud-test.conllu",
+        "sha256": "c7f234f6a7c1b7025f8cab9025239286836e971b653fb1dd3f266a84ac74dbeb",
+        "bytes": 965937
+      },
+      {
+        "name": "boun-README.md",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Turkish-BOUN/09521f40c90904df85524b8e0b43afba6e4c7823/README.md",
+        "sha256": "b3dfa89603a5cc303eeef758f9384596b30d321a632f95a14fef843791a9292e",
+        "bytes": 4462
+      },
+      {
+        "name": "boun-LICENSE.txt",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Turkish-BOUN/09521f40c90904df85524b8e0b43afba6e4c7823/LICENSE.txt",
+        "sha256": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79",
+        "bytes": 202
+      }
+    ],
+    "downloaded_at": "2026-12-10",
+    "data_license": "CC BY-SA 4.0",
+    "software_license": "Dataset, no software included",
+    "origin": "TNC text with BOUN UD annotations",
+    "rights_note": "Commercial use under license; carry dataset/source attribution and document changes",
+    "distribution": "pending_review"
+  },
+  "upstream_package_manifest_sha256": "51ca622f9f333e4880679e8e294584839609d06423b5d5fd7203a09b596b7e2e",
+  "files": {
+    "ATTRIBUTION.md": "df1132d22fe75da3b6bb14501ea7e09146dc9ac8c14ca931fd6e4a8207f401bf",
+    "LICENSE.txt": "899b1804a12ebc090b96339614eede1b64b686721b650a71430b55b5235f7f79"
+  }
+}

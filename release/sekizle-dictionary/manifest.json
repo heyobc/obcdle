@@ -1,0 +1,21 @@
+{
+  "version": "2026-12-11-rc4",
+  "scope": "sekizle-pages-rc4",
+  "license": "CC-BY-SA-4.0",
+  "status": "candidate_not_approved",
+  "human_review": "pending",
+  "counts": {
+    "guesses": 8497,
+    "answers": 1295
+  },
+  "upstream_package_manifest_sha256": "0c4f6c2dd2f63ed4d3fdf08977f591bef05b57e4d9bd77b051958b1a89d003f0",
+  "source_manifests": {
+    "ud-boun": "d26f9a42b86c3a5b4435953b84121ebe02c095545500922a1c9e961a2e3bc012",
+    "tr-wiktionary": "ac2ba6729cc2567256bb50c51a0ba9d85089dc87760208e6c80d6d61d229e777"
+  },
+  "files": {
+    "sekizle_guesses.txt": "2c356a7da38e153704f54e6ed87131f3055fe79969034916cb7e60dd5c828ac8",
+    "sekizle_answers.txt": "715680463d468ceb3590d032b29c94ed0c54aca021a129bbe3da61d9eefd6913",
+    "ATTRIBUTION.md": "4a78c39d5ef18717be42333e1dc4bedbcac467f3e9c87b9774ed167331842446"
+  }
+}

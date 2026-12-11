@@ -1,6 +1,8 @@
 import { existsSync, readFileSync } from 'node:fs'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
+import { fileURLToPath } from 'node:url'
+import { sekizleDictionary } from './scripts/sekizleDictionary.ts'
 
 const playtestData = {
   'answer_graph.json': 'stage39_6_experimental_graph.json',
@@ -9,6 +11,25 @@ const playtestData = {
 
 export default defineConfig(({ command, isPreview, mode }) => {
   const pages = mode === 'pages'
+  const pagesDictionary = fileURLToPath(new URL('./release/sekizle-dictionary/', import.meta.url))
+  const sekizlePages = pages && (command === 'build' || isPreview === true) && existsSync(`${pagesDictionary}manifest.json`)
+  const reportEnabled = sekizlePages && process.env.VITE_WORD_REPORTS_ENABLED === 'true'
+  let reportConnection: { url: string; key: string } | null = null
+  let pagesTurnstileSiteKey: string | null = null
+  if (reportEnabled) {
+    const url = URL.parse(process.env.VITE_SUPABASE_URL ?? '')
+    const key = process.env.VITE_SUPABASE_PUBLISHABLE_KEY?.trim() ?? ''
+    const siteKey = process.env.VITE_TURNSTILE_SITE_KEY?.trim() ?? ''
+    if (!url || url.protocol !== 'https:' || url.username || url.password || url.pathname !== '/' ||
+        url.search || url.hash || !/^sb_publishable_[A-Za-z0-9_-]+$/.test(key)) {
+      throw new Error('Sekizle Pages: HTTPS project URL and publishable Supabase key required')
+    }
+    reportConnection = { url: url.origin, key }
+    if (!/^[A-Za-z0-9_-]{16,64}$/.test(siteKey)) {
+      throw new Error('Sekizle Pages: public Turnstile site key required')
+    }
+    pagesTurnstileSiteKey = siteKey
+  }
   const pagesCalendar = pages && command === 'build'
     ? readFileSync(new URL('./release/pages/src/games/chain/dailyChallenge.ts', import.meta.url), 'utf8')
     : undefined
@@ -27,9 +48,16 @@ export default defineConfig(({ command, isPreview, mode }) => {
       __OBCDLE_PAGES__: JSON.stringify(pages),
       __OBCDLE_PLAYTEST__: JSON.stringify(playtest),
       __OBCDLE_ORIGINAL__: JSON.stringify(original),
+      __OBCDLE_SEKIZLE_PAGES__: JSON.stringify(sekizlePages),
+      __OBCDLE_WORD_REPORT_CONNECTION__: JSON.stringify(reportConnection),
+      ...(pages ? { __OBCDLE_PAGES_TURNSTILE_SITE_KEY__: JSON.stringify(pagesTurnstileSiteKey) } : {}),
     },
     plugins: [
       react(),
+      ...(sekizlePages && command === 'build' ? [sekizleDictionary(pagesDictionary, true)] : []),
+      ...(local && mode === 'sekizle' ? [sekizleDictionary(fileURLToPath(
+        new URL('./data/processed/lexicon_production_rc4/', import.meta.url),
+      ))] : []),
       ...(playtest || pagesCalendar ? [{
         name: 'obcdle-content-source',
         enforce: 'pre' as const,
@@ -37,9 +65,6 @@ export default defineConfig(({ command, isPreview, mode }) => {
           const file = id.replaceAll('\\', '/').split('/').pop()
           if (pagesCalendar && id.replaceAll('\\', '/').endsWith('/src/lib/supabase.ts')) {
             return 'export const supabaseProject = null; export const getSupabaseClient = async () => null'
-          }
-          if (pagesCalendar && id.replaceAll('\\', '/').endsWith('/src/lib/turnstile.ts')) {
-            return 'export const hasTurnstileKey = false; export const requestTurnstileToken = async () => { throw new Error() }'
           }
           if (pagesCalendar && file === 'dailyChallenge.ts') {
             return calendarLiterals.reduce((code, pattern) => {
