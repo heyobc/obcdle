@@ -1,0 +1,31 @@
+{
+  "version": "2026-12-11-rc4",
+  "license": "CC-BY-SA-4.0",
+  "status": "candidate_not_approved",
+  "source": {
+    "id": "kaikki",
+    "url": "https://kaikki.org/trwiktionary/rawdata.html",
+    "version": "trwiktionary 2026-10-02; extracted 2026-11-03",
+    "policy": "conditional-cc-by-sa",
+    "files": [
+      {
+        "name": "kaikki.jsonl.gz",
+        "url": "https://kaikki.org/trwiktionary/raw-wiktextract-data.jsonl.gz",
+        "sha256": "8404795fcb0e7a675e64bdfa4b157a896f537678b9202329cbfa4d811352be65",
+        "bytes": 45899849
+      }
+    ],
+    "downloaded_at": "2026-12-10",
+    "data_license": "Wikimedia text generally CC BY-SA 4.0; imported material may differ",
+    "software_license": "Wiktextract tool identity in extraction metadata",
+    "origin": "Turkish Wiktionary raw extraction",
+    "rights_note": "Per-entry attribution and ShareAlike; no mixed export",
+    "distribution": "pending_review"
+  },
+  "upstream_package_manifest_sha256": "c6fc9a023418ef1d593eff3ae778a74ecd2ecb08f95c05b3abb133422005f4e5",
+  "files": {
+    "ATTRIBUTION.md": "60f7773c024c0dd679be90ece58e5f9d4e43cf3e951aa312a2afff2da7e611d7",
+    "LICENSE.txt": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+    "PAGE_ATTRIBUTION.tsv": "bc3ac1c9bd2bece23df0eb274a23f49e579250e2e6592a46dbd5071be5a04aa5"
+  }
+}

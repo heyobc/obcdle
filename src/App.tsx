@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import ChainGame from './games/chain/ChainGame'
 import StatisticsPanel from './games/chain/StatisticsPanel'
 import type { GameMode } from './games/chain/gameSession'
@@ -7,14 +7,22 @@ import SettingsPanel from './SettingsPanel'
 import { useThemePreference } from './useThemePreference'
 import type { WelcomeMessage } from './welcomeMessages'
 import './App.css'
+import { sekizleAvailable } from './sekizleAvailability'
+
+declare const __OBCDLE_SEKIZLE_PAGES__: boolean
+const SekizleStatistics = import.meta.env.DEV || __OBCDLE_SEKIZLE_PAGES__
+  ? lazy(() => import('./games/octordle/SekizleStatistics')) : null
+const OctordleGame = import.meta.env.DEV || __OBCDLE_SEKIZLE_PAGES__
+  ? lazy(() => import('./games/octordle/OctordleGame')) : null
 
 const links = [
   { href: '#/', label: 'Ana sayfa' },
   { href: '#/kelime-zinciri', label: 'Kelime Zinciri' },
-  { href: '#/gunluk', label: 'Günlük' },
+  ...(sekizleAvailable ? [{ href: '#/octordle', label: 'Sekizle' } as const] : []),
 ] as const
 
 function getRoute() {
+  if (window.location.hash === '#/gunluk') return '#/gunluk'
   return links.find(link => link.href === window.location.hash)?.href ?? '#/'
 }
 
@@ -67,7 +75,7 @@ export default function App({ welcome }: { welcome: WelcomeMessage }) {
 
           <nav className="site-nav" aria-label="Ana menü">
             {links.map(({ href, label }) => (
-              <a key={href} href={href} aria-current={route === href ? 'page' : undefined}>
+              <a key={href} href={href} aria-current={(route === '#/gunluk' ? '#/kelime-zinciri' : route) === href ? 'page' : undefined}>
                 {label}
               </a>
             ))}
@@ -109,6 +117,8 @@ export default function App({ welcome }: { welcome: WelcomeMessage }) {
 
       {route === '#/' ? (
         <HomePage welcome={welcome} />
+      ) : route === '#/octordle' && OctordleGame ? (
+        <Suspense fallback={null}><OctordleGame modalOpen={panel !== null} onOpenStatistics={openStatistics} /></Suspense>
       ) : (
         <ChainGame
           key={entry}
@@ -119,7 +129,9 @@ export default function App({ welcome }: { welcome: WelcomeMessage }) {
         />
       )}
 
-      {panel === 'statistics' && <StatisticsPanel onClose={closePanel} />}
+      {panel === 'statistics' && (route === '#/octordle' && SekizleStatistics
+        ? <Suspense fallback={null}><SekizleStatistics onClose={closePanel} /></Suspense>
+        : <StatisticsPanel onClose={closePanel} />)}
       {panel === 'settings' && (
         <SettingsPanel preference={preference} onChange={changePreference} onClose={closePanel} />
       )}

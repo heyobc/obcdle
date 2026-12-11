@@ -27,7 +27,26 @@ jobs:
           python-version: '3.12'
       - run: npm ci
       - run: npm test
-      - run: npm run build:pages
+      - run: npm run lint
+      - run: |
+          if [[ "$VITE_WORD_REPORTS_ENABLED" != "true" ]]; then
+            echo "::error::VITE_WORD_REPORTS_ENABLED must be true for this release"
+            exit 1
+          fi
+          if [[ ! "$VITE_TURNSTILE_SITE_KEY" =~ ^0x4[A-Za-z0-9_-]{21}$ ]]; then
+            echo "::error::A production Turnstile site key is required"
+            exit 1
+          fi
+          if [[ ! "$VITE_SUPABASE_URL" =~ ^https://[a-z0-9]+\.supabase\.co/?$ ]]; then
+            echo "::error::An HTTPS Supabase project URL is required"
+            exit 1
+          fi
+          npm run build:pages
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          VITE_WORD_REPORTS_ENABLED: ${{ vars.VITE_WORD_REPORTS_ENABLED }}
+          VITE_TURNSTILE_SITE_KEY: ${{ vars.VITE_TURNSTILE_SITE_KEY }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
